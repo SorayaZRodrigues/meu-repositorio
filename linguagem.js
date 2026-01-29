@@ -3,6 +3,8 @@ function linguagemDosGatosECachorros(animal) {
   return 'au au'
 else if (animal == 'gato')
   return 'miau'
+else if (animal == 'vaca')
+    return 'muuu'
 else
- return 'Informe gato ou cachorro'
+ return 'Informe gato, cachorro ou vaca'
 }
